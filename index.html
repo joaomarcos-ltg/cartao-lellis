@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DE LELLIS SHOW | Voz & Violão • Banda • Cover Elvis</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #09090b;
+      color: #f4f4f5;
+    }
+    .font-title {
+      font-family: 'Cinzel', serif;
+    }
+    .gold-gradient {
+      background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #aa8220 100%);
+    }
+    .gold-text {
+      background: linear-gradient(135deg, #f3e5ab 0%, #d4af37 60%, #aa8220 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-bg {
+      background: radial-gradient(circle at top center, rgba(212, 175, 55, 0.28) 0%, rgba(24, 24, 27, 0.96) 65%, #121215 100%);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex justify-center py-4 px-3">
+
+  <!-- Container Principal Mobile-First -->
+  <main class="w-full max-w-[440px] bg-[#121215] rounded-[28px] overflow-hidden shadow-2xl border border-zinc-800/80 relative">
+
+    <!-- Topo / Cabeçalho -->
+    <header class="hero-bg pt-5 pb-6 px-5 text-center relative border-b border-zinc-800/60">
+      <!-- Barra superior -->
+      <div class="flex justify-between items-center mb-5">
+        <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold tracking-wider uppercase px-3 py-1.5 rounded-full bg-black/50 border border-amber-500/30 text-amber-300">
+          <i class="fa-solid fa-guitar"></i> DE LELLIS SHOW
+        </span>
+        <button onclick="openQR()" class="inline-flex items-center gap-1.5 text-[11px] font-semibold px-3 py-1.5 rounded-full bg-black/50 border border-zinc-700 hover:border-amber-400 text-zinc-200 transition">
+          <i class="fa-solid fa-qrcode text-amber-400"></i> QR Code
+        </button>
+      </div>
+
+      <!-- Foto de Perfil Circular -->
+      <div class="relative w-28 h-28 mx-auto mb-4">
+        <div class="w-full h-full rounded-full p-[3px] gold-gradient shadow-lg shadow-amber-500/20">
+          <!-- Salve a foto de perfil na mesma pasta como perfil.jpg -->
+          <img src="perfil.jpg" alt="De Lellis Show" class="w-full h-full rounded-full object-cover bg-zinc-900"
+               onerror="this.style.display='none'; document.getElementById('fallback-logo').style.display='flex';" />
+          <div id="fallback-logo" style="display:none;" class="w-full h-full rounded-full bg-zinc-950 items-center justify-center flex-col">
+            <i class="fa-solid fa-microphone-lines text-amber-400 text-lg mb-0.5"></i>
+            <span class="font-title text-2xl font-bold gold-text leading-none">DL</span>
+          </div>
+        </div>
+        <span class="absolute bottom-1 right-1 w-5 h-5 bg-emerald-500 border-[3px] border-[#121215] rounded-full" title="Disponível para shows"></span>
+      </div>
+
+      <h1 class="font-title text-2xl font-bold tracking-wide text-white">DE LELLIS SHOW</h1>
+      <p class="text-[11px] font-semibold tracking-[0.18em] uppercase text-amber-400 mt-1">
+        Voz & Violão • Banda • Cover Elvis Presley
+      </p>
+      <p class="text-xs text-zinc-400 mt-2 max-w-[320px] mx-auto leading-relaxed">
+        Show para bares, festas, casamentos e grandes eventos em todo o Brasil.
+      </p>
+    </header>
+
+    <!-- Corpo / Ações Principais -->
+    <div class="p-5 space-y-3">
+
+      <!-- Botão WhatsApp Principal -->
+      <a href="https://wa.me/5514997600251?text=Ol%C3%A1%20Lellis!%20Vi%20seu%20Cart%C3%A3o%20Digital%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20show."
+         target="_blank" rel="noopener noreferrer"
+         class="flex items-center justify-between w-full p-3.5 rounded-2xl bg-[#10b981] hover:bg-[#059669] transition shadow-lg shadow-emerald-950/50 group">
+        <div class="flex items-center gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center text-white text-xl">
+            <i class="fa-brands fa-whatsapp"></i>
+          </div>
+          <div class="text-left">
+            <div class="font-bold text-white text-sm">Chamar no WhatsApp</div>
+            <div class="text-emerald-100 text-xs">(14) 99760-0251 • Orçamentos e Agenda</div>
+          </div>
+        </div>
+        <i class="fa-solid fa-chevron-right text-white/80 text-xs pr-1 group-hover:translate-x-0.5 transition"></i>
+      </a>
+
+      <!-- Botão Vídeos -->
+      <a href="#videos"
+         class="flex items-center justify-between w-full p-3.5 rounded-2xl gold-gradient hover:brightness-105 transition shadow-lg shadow-amber-950/40 group">
+        <div class="flex items-center gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-black/15 flex items-center justify-center text-zinc-950 text-lg">
+            <i class="fa-solid fa-play"></i>
+          </div>
+          <div class="text-left">
+            <div class="font-bold text-zinc-950 text-sm">Assistir Vídeos dos Shows</div>
+            <div class="text-zinc-900/80 text-xs font-medium">Confira apresentações e TV ao vivo</div>
+          </div>
+        </div>
+        <i class="fa-solid fa-chevron-right text-zinc-950/70 text-xs pr-1 group-hover:translate-x-0.5 transition"></i>
+      </a>
+
+      <!-- Botão Trajetória -->
+      <a href="#historia"
+         class="flex items-center justify-between w-full p-3.5 rounded-2xl bg-zinc-900/90 hover:bg-zinc-800/90 border border-zinc-800 transition group">
+        <div class="flex items-center gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/10 flex items-center justify-center text-amber-400 text-base">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <div class="text-left">
+            <div class="font-semibold text-white text-sm">Trajetória & Credenciais</div>
+            <div class="text-zinc-400 text-xs">Bandas, TV nacional e grandes públicos</div>
+          </div>
+        </div>
+        <i class="fa-solid fa-chevron-right text-zinc-500 text-xs pr-1 group-hover:translate-x-0.5 transition"></i>
+      </a>
+
+      <!-- Botão Salvar Contato (.vcf) -->
+      <button onclick="downloadVCF()"
+              class="flex items-center justify-between w-full p-3.5 rounded-2xl bg-zinc-900/90 hover:bg-zinc-800/90 border border-zinc-800 transition group">
+        <div class="flex items-center gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/10 flex items-center justify-center text-amber-400 text-base">
+            <i class="fa-solid fa-address-book"></i>
+          </div>
+          <div class="text-left">
+            <div class="font-semibold text-white text-sm">Salvar Contato na Agenda</div>
+            <div class="text-zinc-400 text-xs">Adicionar De Lellis Show ao celular</div>
+          </div>
+        </div>
+        <i class="fa-solid fa-download text-zinc-500 text-xs pr-1"></i>
+      </button>
+
+      <!-- Grade de Redes Sociais (Aguardando links do Instagram/Face/YouTube) -->
+      <div class="grid grid-cols-4 gap-2.5 pt-2">
+        <a href="#" title="Em breve" class="flex flex-col items-center justify-center py-3 rounded-2xl bg-zinc-900/80 border border-zinc-800/80 hover:border-amber-500/40 transition opacity-70">
+          <i class="fa-brands fa-instagram text-pink-400 text-lg mb-1"></i>
+          <span class="text-[11px] text-zinc-300">Insta</span>
+        </a>
+        <a href="#" title="Em breve" class="flex flex-col items-center justify-center py-3 rounded-2xl bg-zinc-900/80 border border-zinc-800/80 hover:border-amber-500/40 transition opacity-70">
+          <i class="fa-brands fa-facebook text-blue-500 text-lg mb-1"></i>
+          <span class="text-[11px] text-zinc-300">Face</span>
+        </a>
+        <a href="#videos" class="flex flex-col items-center justify-center py-3 rounded-2xl bg-zinc-900/80 border border-zinc-800/80 hover:border-amber-500/40 transition">
+          <i class="fa-brands fa-youtube text-red-500 text-lg mb-1"></i>
+          <span class="text-[11px] text-zinc-300">YouTube</span>
+        </a>
+        <a href="tel:+5514997600251" class="flex flex-col items-center justify-center py-3 rounded-2xl bg-zinc-900/80 border border-zinc-800/80 hover:border-amber-500/40 transition">
+          <i class="fa-solid fa-phone text-amber-400 text-lg mb-1"></i>
+          <span class="text-[11px] text-zinc-300">Ligar</span>
+        </a>
+      </div>
+
+      <!-- Formatos de Show -->
+      <section class="pt-5">
+        <h2 class="flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-amber-400 mb-3">
+          <i class="fa-solid fa-music"></i> Formatos de Show
+        </h2>
+        <div class="space-y-2.5">
+          <div class="p-3.5 rounded-2xl bg-zinc-900/70 border border-zinc-800/80 flex gap-3 items-start">
+            <i class="fa-solid fa-crown text-amber-400 mt-1"></i>
+            <div>
+              <h3 class="text-sm font-bold text-white">Show Cover Elvis Presley</h3>
+              <p class="text-xs text-zinc-400 mt-0.5 leading-relaxed">Macacão clássico, repertório inesquecível e alta presença de palco para emocionar e levantar o público em eventos.</p>
+            </div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-zinc-900/70 border border-zinc-800/80 flex gap-3 items-start">
+            <i class="fa-solid fa-guitar text-amber-400 mt-1"></i>
+            <div>
+              <h3 class="text-sm font-bold text-white">Voz & Violão / Acústico</h3>
+              <p class="text-xs text-zinc-400 mt-0.5 leading-relaxed">Ideal para bares, restaurantes e eventos intimistas, com clássicos nacionais, internacionais, MPB e pop rock.</p>
+            </div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-zinc-900/70 border border-zinc-800/80 flex gap-3 items-start">
+            <i class="fa-solid fa-drum text-amber-400 mt-1"></i>
+            <div>
+              <h3 class="text-sm font-bold text-white">Banda Completa / Bailes</h3>
+              <p class="text-xs text-zinc-400 mt-0.5 leading-relaxed">Estrutura completa para festas, casamentos, condomínios e eventos corporativos de alto nível.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trajetória & Credenciais -->
+      <section id="historia" class="pt-5">
+        <h2 class="flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-amber-400 mb-3">
+          <i class="fa-solid fa-star"></i> Trajetória & Credenciais
+        </h2>
+        <div class="p-4 rounded-2xl bg-zinc-900/70 border border-zinc-800/80 space-y-3 text-xs text-zinc-300 leading-relaxed">
+          <div class="border-l-2 border-amber-500 pl-3">
+            <div class="font-bold text-amber-300 uppercase tracking-wide text-[11px]">Anos 80 • Início</div>
+            <p class="mt-0.5">Primeira banda <strong class="text-white">Miltom Pavezzi</strong> (baile em Promissão, 1982) e passagem pela <strong class="text-white">Expresso Super Som</strong> (Londrina — 3 anos viajando o mundo com Cover do Elvis), Zaratruska e Santa Maria de SP.</p>
+          </div>
+          <div class="border-l-2 border-amber-500 pl-3">
+            <div class="font-bold text-amber-300 uppercase tracking-wide text-[11px]">1995 • TV Nacional</div>
+            <p class="mt-0.5">Dupla <strong class="text-white">Lellis & Lennon</strong> — apresentações no <strong class="text-white">Programa do Bolinha</strong>, <strong class="text-white">Programa Raul Gil</strong> (apadrinhados por <strong class="text-white">Tonico & Tinoco</strong>) e na <strong class="text-white">Record</strong> com Marcelo Costa.</p>
+          </div>
+          <div class="border-l-2 border-amber-500 pl-3">
+            <div class="font-bold text-amber-300 uppercase tracking-wide text-[11px]">Parcerias & Composições</div>
+            <p class="mt-0.5">Composição de <em>"Deus Salve a América"</em> com <strong class="text-white">Zezé Di Camargo</strong> e Fauze no Studio Moch (de Osvaldo dos Pholhas), encontro com <strong class="text-white">Maurício & Mauri</strong>, <strong class="text-white">Nico Fidenco</strong> ("Sapore di Sale"), <strong class="text-white">Vendramine</strong> (da banda de Chitãozinho & Xororó) e <strong class="text-white">Roberto Carlos</strong>.</p>
+          </div>
+          <div class="border-l-2 border-amber-500 pl-3">
+            <div class="font-bold text-amber-300 uppercase tracking-wide text-[11px]">Grandes Públicos</div>
+            <p class="mt-0.5">Show Cover do Elvis em <strong class="text-white">Aparecida do Norte (1998)</strong> para mais de <strong class="text-white">3.000 pessoas</strong> e evento no Condomínio Barra do Vento (Ivatuba-PR) com <strong class="text-white">700 pessoas</strong> (lotação esgotada).</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Vídeos no YouTube (Cards com Thumbnail + Play — Sem Erro 153!) -->
+      <section id="videos" class="pt-5">
+        <h2 class="flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-amber-400 mb-3">
+          <i class="fa-brands fa-youtube text-red-500 text-sm"></i> Vídeos no YouTube
+        </h2>
+        <div class="space-y-3" id="video-list"></div>
+      </section>
+
+      <!-- Rodapé -->
+      <footer class="pt-6 pb-2 text-center border-t border-zinc-800/60 mt-4">
+        <p class="text-[11px] text-zinc-400 flex items-center justify-center gap-1.5">
+          <i class="fa-solid fa-location-dot text-amber-400"></i>
+          Atendimento em toda a região e interior de SP / PR
+        </p>
+        <p class="text-[10px] text-zinc-600 mt-1">
+          Cartão Digital & NFC por <strong class="text-zinc-400">Legião Técnica Group</strong>
+        </p>
+      </footer>
+    </div>
+  </main>
+
+  <!-- Modal QR Code -->
+  <div id="qr-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4 z-50" onclick="closeQR()">
+    <div class="bg-[#18181b] border border-amber-500/40 rounded-3xl p-6 max-w-xs w-full text-center shadow-2xl" onclick="event.stopPropagation()">
+      <h3 class="font-title text-lg font-bold text-white mb-1">DE LELLIS SHOW</h3>
+      <p class="text-xs text-zinc-400 mb-4">Aponte a câmera para chamar no WhatsApp</p>
+      <div class="bg-white p-3 rounded-2xl inline-block mb-4">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://wa.me/5514997600251" alt="QR Code WhatsApp" class="w-44 h-44" />
+      </div>
+      <button onclick="closeQR()" class="w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 font-bold text-sm transition">
+        Fechar
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const videos = [
+      { id: 'MlN8_dRShOU', title: 'Lellis & Lennon — Programa do Bolinha', sub: 'Apresentação histórica na TV' },
+      { id: '6F_xuKRgpJM', title: 'De Lellis Show — Ao Vivo 1', sub: 'Toque para assistir no YouTube' },
+      { id: 'AivSz6Ihsjs', title: 'De Lellis Show — Ao Vivo 2', sub: 'Toque para assistir no YouTube' },
+      { id: '6sHN5WQIuu0', title: 'De Lellis Show — Ao Vivo 3', sub: 'Toque para assistir no YouTube' },
+      { id: '1tEyJQIBQkQ', title: 'De Lellis Show — Ao Vivo 4', sub: 'Toque para assistir no YouTube' },
+      { id: '6hKR5KsvF-s', title: 'De Lellis Show — Ao Vivo 5', sub: 'Toque para assistir no YouTube' }
+    ];
+
+    const listEl = document.getElementById('video-list');
+    videos.forEach(v => {
+      listEl.innerHTML += `
+        <a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener noreferrer"
+           class="block rounded-2xl overflow-hidden bg-zinc-900 border border-zinc-800 hover:border-amber-500/50 transition group">
+          <div class="relative aspect-video bg-zinc-950 overflow-hidden">
+            <img src="https://img.youtube.com/vi/${v.id}/hqdefault.jpg" alt="${v.title}"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-300 opacity-85 group-hover:opacity-100" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-center justify-center">
+              <div class="w-12 h-12 rounded-full bg-amber-500/95 text-zinc-950 flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                <i class="fa-solid fa-play text-lg ml-0.5"></i>
+              </div>
+            </div>
+          </div>
+          <div class="px-3.5 py-2.5 flex items-center justify-between">
+            <div>
+              <div class="text-xs font-bold text-white">${v.title}</div>
+              <div class="text-[11px] text-zinc-400">${v.sub}</div>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square text-amber-400 text-xs"></i>
+          </div>
+        </a>
+      `;
+    });
+
+    function openQR() {
+      const m = document.getElementById('qr-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+    function closeQR() {
+      const m = document.getElementById('qr-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function downloadVCF() {
+      const vcard = [
+        'BEGIN:VCARD',
+        'VERSION:3.0',
+        'FN:De Lellis Show',
+        'ORG:De Lellis Show - Música ao Vivo & Cover Elvis',
+        'TEL;TYPE=CELL:+5514997600251',
+        'NOTE:Voz & Violão, Banda Completa e Show Cover Elvis Presley.',
+        'END:VCARD'
+      ].join('\n');
+      const blob = new Blob([vcard], { type: 'text/vcard' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'De-Lellis-Show.vcf';
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>
